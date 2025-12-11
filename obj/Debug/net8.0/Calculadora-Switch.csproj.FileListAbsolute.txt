@@ -1,0 +1,14 @@
+C:\Users\Fellipe\OneDrive\Desktop\Fellipe\Calculadora-Switch\bin\Debug\net8.0\Calculadora-Switch.exe
+C:\Users\Fellipe\OneDrive\Desktop\Fellipe\Calculadora-Switch\bin\Debug\net8.0\Calculadora-Switch.deps.json
+C:\Users\Fellipe\OneDrive\Desktop\Fellipe\Calculadora-Switch\bin\Debug\net8.0\Calculadora-Switch.runtimeconfig.json
+C:\Users\Fellipe\OneDrive\Desktop\Fellipe\Calculadora-Switch\bin\Debug\net8.0\Calculadora-Switch.dll
+C:\Users\Fellipe\OneDrive\Desktop\Fellipe\Calculadora-Switch\bin\Debug\net8.0\Calculadora-Switch.pdb
+C:\Users\Fellipe\OneDrive\Desktop\Fellipe\Calculadora-Switch\obj\Debug\net8.0\Calculadora-Switch.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Fellipe\OneDrive\Desktop\Fellipe\Calculadora-Switch\obj\Debug\net8.0\Calculadora-Switch.AssemblyInfoInputs.cache
+C:\Users\Fellipe\OneDrive\Desktop\Fellipe\Calculadora-Switch\obj\Debug\net8.0\Calculadora-Switch.AssemblyInfo.cs
+C:\Users\Fellipe\OneDrive\Desktop\Fellipe\Calculadora-Switch\obj\Debug\net8.0\Calculadora-Switch.csproj.CoreCompileInputs.cache
+C:\Users\Fellipe\OneDrive\Desktop\Fellipe\Calculadora-Switch\obj\Debug\net8.0\Calculadora-Switch.dll
+C:\Users\Fellipe\OneDrive\Desktop\Fellipe\Calculadora-Switch\obj\Debug\net8.0\refint\Calculadora-Switch.dll
+C:\Users\Fellipe\OneDrive\Desktop\Fellipe\Calculadora-Switch\obj\Debug\net8.0\Calculadora-Switch.pdb
+C:\Users\Fellipe\OneDrive\Desktop\Fellipe\Calculadora-Switch\obj\Debug\net8.0\Calculadora-Switch.genruntimeconfig.cache
+C:\Users\Fellipe\OneDrive\Desktop\Fellipe\Calculadora-Switch\obj\Debug\net8.0\ref\Calculadora-Switch.dll
